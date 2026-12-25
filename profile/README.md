@@ -38,7 +38,7 @@ feed telling you what to like.
 
 ### Projects
 
-| | |
+| Project | What it is |
 |---|---|
 | [**margin**](https://github.com/marginplayer/margin) | The desktop app (Electron, React, TypeScript) |
 | [**marginplayer.com**](https://marginplayer.com) | The website, in [`margin/site`](https://github.com/marginplayer/margin/tree/main/site) |
